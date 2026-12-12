@@ -1,0 +1,13 @@
+# HR_RAG_Mongo - works on Python 3.11 to 3.14 (Windows / Mac / Linux)
+pymongo>=4.10          # MongoDB (system of record)
+chromadb>=1.0          # Chroma vector store (HNSW index)
+sentence-transformers>=5.0   # embeddings (downloads all-MiniLM-L6-v2, ~90 MB, once)
+pypdf>=6.0             # read PDFs
+python-dotenv>=1.0     # read common/.env
+numpy>=2.0
+matplotlib>=3.9        # charts in Exp 15 and Exp 16
+openai>=1.50           # Exp 17: GPT answer generation
+fastapi>=0.115         # Exp 17: the /ask endpoint
+uvicorn>=0.30          # Exp 17: runs the FastAPI server
+# Optional (extras/ivf_tradeoff_faiss.py):
+# faiss-cpu>=1.13

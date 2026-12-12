@@ -1,0 +1,15 @@
+{
+  "chunk_size": 300,
+  "chunk_overlap": 45,
+  "k": 5,
+  "measured": {
+    "chunk_size": 300,
+    "chunks": 273,
+    "hit@1": 0.867,
+    "hit@3": 0.9,
+    "hit@5": 1.0,
+    "mrr": 0.905,
+    "ndcg@5": 0.603
+  },
+  "date": "2026-12-10"
+}

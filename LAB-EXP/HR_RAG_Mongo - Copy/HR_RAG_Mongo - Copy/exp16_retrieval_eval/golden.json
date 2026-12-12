@@ -1,0 +1,274 @@
+[
+ {
+  "id": "q01",
+  "question": "How many vacation days do full-time employees get per year?",
+  "doc_id": "doc07_leave",
+  "pages": [
+   1
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q02",
+  "question": "How many days of paid sick leave do I receive?",
+  "doc_id": "doc07_leave",
+  "pages": [
+   1
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q03",
+  "question": "How many paid holidays does the company observe?",
+  "doc_id": "doc07_leave",
+  "pages": [
+   1
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q04",
+  "question": "Do unused personal days carry over to next year?",
+  "doc_id": "doc07_leave",
+  "pages": [
+   2
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q05",
+  "question": "How many weeks of paid parental leave does a primary caregiver get?",
+  "doc_id": "doc07_leave",
+  "pages": [
+   2
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q06",
+  "question": "How many days off can I take if a family member dies?",
+  "doc_id": "doc07_leave",
+  "pages": [
+   2
+  ],
+  "type": "paraphrase"
+ },
+ {
+  "id": "q07",
+  "question": "Will I still be paid if I am called for jury duty?",
+  "doc_id": "doc07_leave",
+  "pages": [
+   2
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q08",
+  "question": "What time should I reach the office on my first day?",
+  "doc_id": "doc02_onboarding",
+  "pages": [
+   1
+  ],
+  "type": "paraphrase"
+ },
+ {
+  "id": "q09",
+  "question": "Will someone help me settle in as a new joiner?",
+  "doc_id": "doc02_onboarding",
+  "pages": [
+   1
+  ],
+  "type": "paraphrase"
+ },
+ {
+  "id": "q10",
+  "question": "What happens during the probation period?",
+  "doc_id": "doc02_onboarding",
+  "pages": [
+   2
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q11",
+  "question": "What are the standard office working hours?",
+  "doc_id": "doc03_general",
+  "pages": [
+   1
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q12",
+  "question": "Can I wear jeans and sneakers to work?",
+  "doc_id": "doc03_general",
+  "pages": [
+   2
+  ],
+  "type": "paraphrase"
+ },
+ {
+  "id": "q13",
+  "question": "How often is salary paid?",
+  "doc_id": "doc05_compensation",
+  "pages": [
+   1
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q14",
+  "question": "When will I get my W-2 tax form?",
+  "doc_id": "doc05_compensation",
+  "pages": [
+   1
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q15",
+  "question": "How much does the company contribute to my 401(k)?",
+  "doc_id": "doc06_employee",
+  "pages": [
+   2
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q16",
+  "question": "When does my health insurance coverage start after joining?",
+  "doc_id": "doc06_employee",
+  "pages": [
+   1
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q17",
+  "question": "Is there free counselling if I feel stressed?",
+  "doc_id": "doc06_employee",
+  "pages": [
+   1,
+   2
+  ],
+  "type": "paraphrase"
+ },
+ {
+  "id": "q18",
+  "question": "How much tuition reimbursement can I get?",
+  "doc_id": "doc06_employee",
+  "pages": [
+   2
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q19",
+  "question": "How often are performance reviews conducted?",
+  "doc_id": "doc08_performance",
+  "pages": [
+   1
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q20",
+  "question": "What is a Performance Improvement Plan?",
+  "doc_id": "doc08_performance",
+  "pages": [
+   3
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q21",
+  "question": "After how long can I move to another team?",
+  "doc_id": "doc08_performance",
+  "pages": [
+   3
+  ],
+  "type": "paraphrase"
+ },
+ {
+  "id": "q22",
+  "question": "What are the rules for creating a password?",
+  "doc_id": "doc09_it",
+  "pages": [
+   1
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q23",
+  "question": "I found a USB stick on my desk, what should I do?",
+  "doc_id": "doc09_it",
+  "pages": [
+   2,
+   3
+  ],
+  "type": "paraphrase"
+ },
+ {
+  "id": "q24",
+  "question": "How do I use a fire extinguisher?",
+  "doc_id": "doc10_workplace",
+  "pages": [
+   2
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q25",
+  "question": "Where should we gather after leaving the building in a fire?",
+  "doc_id": "doc10_workplace",
+  "pages": [
+   2
+  ],
+  "type": "paraphrase"
+ },
+ {
+  "id": "q26",
+  "question": "What should I do if I have a conflict of interest?",
+  "doc_id": "doc04_code",
+  "pages": [
+   2
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q27",
+  "question": "How do I report harassment at work?",
+  "doc_id": "doc04_code",
+  "pages": [
+   1
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q28",
+  "question": "When was the company founded?",
+  "doc_id": "doc01_welcome",
+  "pages": [
+   1
+  ],
+  "type": "direct"
+ },
+ {
+  "id": "q29",
+  "question": "సెలవులు ఎన్ని రోజులు ఇస్తారు?",
+  "doc_id": "doc07_leave",
+  "pages": [
+   1
+  ],
+  "type": "telugu"
+ },
+ {
+  "id": "q30",
+  "question": "मुझे साल में कितनी sick leave मिलती है?",
+  "doc_id": "doc07_leave",
+  "pages": [
+   1
+  ],
+  "type": "hindi"
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {"query": "what is LIFO", "answer": "stacks", "type": "keyword"},
+ {"query": "how to handle collision in hash table", "answer": "hashing", "type": "keyword"},
+ {"query": "heapify priority queue", "answer": "heaps", "type": "keyword"},
+ {"query": "Dijkstra negative edge weights", "answer": "shortest-paths", "type": "keyword"},
+ {"query": "inorder traversal of binary search tree", "answer": "bst", "type": "keyword"},
+ {"query": "last in first out", "answer": "stacks", "type": "paraphrase"},
+ {"query": "why is my recursive fibonacci so slow", "answer": "recursion", "type": "paraphrase"},
+ {"query": "which sorting method is slow when the input is already ordered", "answer": "quick-sort", "type": "paraphrase"},
+ {"query": "how to explore a network level by level", "answer": "graphs", "type": "paraphrase"},
+ {"query": "fastest way to look up an item by its position", "answer": "arrays", "type": "paraphrase"},
+ {"query": "why can binary search overflow", "answer": "binary-search", "type": "keyword"},
+ {"query": "స్టాక్ అంటే ఏమిటి", "answer": "stacks", "type": "multilingual"},
+ {"query": "क्यू में तत्व किस क्रम में निकलते हैं", "answer": "queues", "type": "multilingual"},
+ {"query": "బైనరీ సెర్చ్ ఎంత వేగంగా పనిచేస్తుంది", "answer": "binary-search", "type": "multilingual"},
+ {"query": "hash table collision kya hota hai", "answer": "hashing", "type": "multilingual"}
+]
