@@ -1,0 +1,13 @@
+﻿Prompt,Temperature,Rank,Token ID,Candidate Token,Raw Logit,Scaled Logit,Probability (%)
+Artificial Intelligence is,1.0,1,257,' a',-103.8889,-103.8889,14.14
+Artificial Intelligence is,1.0,2,262,' the',-104.7935,-104.7935,5.72
+Artificial Intelligence is,1.0,3,407,' not',-105.1132,-105.1132,4.16
+Artificial Intelligence is,1.0,4,281,' an',-105.2213,-105.2213,3.73
+Artificial Intelligence is,1.0,5,530,' one',-105.7811,-105.7811,2.13
+Artificial Intelligence is,1.0,6,783,' now',-105.8311,-105.8311,2.03
+my name is sahithi,1.0,1,11,"','",-68.4553,-68.4553,18.1
+my name is sahithi,1.0,2,13,'.',-69.1332,-69.1332,9.19
+my name is sahithi,1.0,3,290,' and',-69.8903,-69.8903,4.31
+my name is sahithi,1.0,4,357,' (',-69.9121,-69.9121,4.22
+my name is sahithi,1.0,5,553,"',""'",-70.1055,-70.1055,3.48
+my name is sahithi,1.0,6,526,"'.""'",-70.5064,-70.5064,2.33
